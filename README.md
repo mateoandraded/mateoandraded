@@ -1,11 +1,31 @@
 <p align="center"><img src="assets/banner.webp" width="100%" alt="hi, i'm Mateo Andrade" /></p>
 
 
-I am a Computer Engineering student at ESPOL University in Ecuador. I am passionate about LLMs, research, and UX development for emerging technologies. I am interested in understanding how modern AI models can integrate external knowledge, deep context, and reasoning capabilities to address increasingly complex problems and translate that complexity into intuitive, meaningful human experiences.
+I am a Computer Engineering student at ESPOL in Ecuador, and I build AI products that feel simple and human. I work on GenAI at **Banco Guayaquil**, and this year I also worked with **Jelou** and **Portafolio Futuro**.
 
-My goal is to contribute to the research and development of tools that amplify human creativity, productivity, and capabilities.
+## Projects
 
-This year, I have worked on enhancing AI solutions and user experiences at Jelou and at FUTURO, a brokerage firm that is part of the Guayaquil Stock Exchange. Currently, I am part of the GenAI division at Banco Guayaquil, one of the largest banks in Ecuador.
+<img src="assets/ecovalle.webp" width="42%" align="left" alt="EcoValle, a farm where rabbits, deer, a fox and a puma live next to the prediction of the graph neural network" />
+
+<br/>**EcoValle** · *2024 – 2026*
+
+A game that teaches how machine learning predicts. You build an ecosystem, and a graph neural network estimates if every species will still be alive on day 40.
+
+[Play it](https://mateoandraded.github.io/ecosistem_stability/) · [See the code](https://github.com/mateoandraded/ecosistem_stability)
+
+<br clear="both" />
+<br/>
+
+<img src="assets/foodtrack.webp" width="42%" align="left" alt="FoodTrack on two phones: the daily progress and a plate of guatita with its nutrition facts" />
+
+**FoodTrack** · *Oct – Dec 2025*
+
+Take a photo of an Ecuadorian dish and get its nutrition facts. A vision model recognizes the plate, then a RAG pipeline looks it up in a vector database of more than 100 dishes, so the AI explains real numbers instead of guessing them. Team project with TAWS, the research and technology club at ESPOL.
+
+[See the code](https://github.com/mateoandraded/FoodTrack-EC)
+
+<br clear="both" />
+<br/>
 
 ## Selected work
 
@@ -54,8 +74,6 @@ Toro is more than a chatbot. It takes actions inside the chat, guides you to the
 <br clear="both" />
 <br/>
 
-<img src="assets/futuro-award.webp" width="100%" alt="The Futuro team with their award. Number 1 stock investing app in Ecuador in 2026, and leader in digital innovation two years in a row" />
-
 **Most downloaded stock investing app in Ecuador in 2026.** Futuro was also named the country's leading brokerage in innovation and digital transformation by the Guayaquil Stock Exchange, at [Noche de Estrellas 2026](https://www.instagram.com/p/DhRAJsjGnk0/).
 
 <br/>
@@ -73,30 +91,6 @@ I supported **more than 5 transnational companies** in **Ecuador, Colombia, Peru
 
 I also worked on a World Cup 2026 bot, where people check the matches and save their predictions without leaving WhatsApp. [Watch the reel](https://www.instagram.com/reel/DXhCOkbjgt8/).
 
-<br/>
-
-## Projects
-
-<img src="assets/ecovalle.webp" width="42%" align="left" alt="EcoValle, a farm where rabbits, deer, a fox and a puma live next to the prediction of the graph neural network" />
-
-<br/>**EcoValle** · *2024 – 2026*
-
-A game that teaches how machine learning predicts. You build an ecosystem, and a graph neural network estimates if every species will still be alive on day 40.
-
-[Play it](https://mateoandraded.github.io/ecosistem_stability/) · [See the code](https://github.com/mateoandraded/ecosistem_stability)
-
-<br clear="both" />
-<br/>
-
-<img src="assets/foodtrack.webp" width="42%" align="left" alt="FoodTrack on two phones: the daily progress and a plate of guatita with its nutrition facts" />
-
-**FoodTrack** · *Oct – Dec 2025*
-
-Take a photo of an Ecuadorian dish and get its nutrition facts. A vision model recognizes the plate, then a RAG pipeline looks it up in a vector database of more than 100 dishes, so the AI explains real numbers instead of guessing them. Team project with TAWS, the research and technology club at ESPOL.
-
-[See the code](https://github.com/mateoandraded/FoodTrack-EC)
-
-<br clear="both" />
 <br/>
 
 ## Activities and Scholarships
@@ -134,7 +128,7 @@ TAWS is the research and technology club at ESPOL, and the crew I share all of t
 
 ## Technologies
 
-<img src="assets/toolbox.svg" width="100%" alt="My tools: Claude, OpenAI, MCP, LangChain, LangGraph, Hugging Face, PyTorch, TensorFlow, OpenCV, YOLO, Databricks, MongoDB, PostgreSQL, MySQL, Firebase, pandas, NumPy, scikit-learn, Jupyter, Colab, Python, TypeScript, JavaScript, Kotlin, Java, HTML, CSS, Bash, Django, FastAPI, React, React Native, Next.js, Ionic, Android, Tailwind, Three.js, Material UI, Vite, WhatsApp, AWS, Azure, Docker, Vercel, Actions, Git, GitHub, Postman, Playwright, Arduino, Figma, FigJam, Framer, Miro, Maze, Canva, Material, Notion, Meta Ads, Instagram" />
+<img src="assets/toolbox.svg" width="100%" alt="My tools: Claude, OpenAI, MCP, LangChain, PyTorch, Databricks, MongoDB, PostgreSQL, pandas, scikit-learn, Python, TypeScript, JavaScript, Kotlin, Java, React, Next.js, Ionic, Django, FastAPI, AWS, Azure, Docker, Vercel, Git, Figma, FigJam, Canva, Notion, Meta Ads" />
 
 **AI** · agents, RAG, MCP servers, vector databases, computer vision, graph neural networks<br/>
 **Data and cloud** · Databricks at the bank, SQL and MongoDB, AWS and Azure, Docker to run MCP servers<br/>
